@@ -1,0 +1,18 @@
+{
+  "name": "scope-drift",
+  "version": "0.1.0",
+  "description": "Context-aware session scope monitor for Claude Code",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "typescript": "^5.5.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT"
+}
